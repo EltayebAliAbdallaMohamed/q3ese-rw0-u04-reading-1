@@ -579,4 +579,4 @@ document.addEventListener("touchend", function (e) {
   if (touchEndX > touchStartX + 50) prevSentence();
 });
 
-loadData("data_1.json");
+loadData("data_3.json");
